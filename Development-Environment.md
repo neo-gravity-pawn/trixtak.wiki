@@ -6,11 +6,8 @@ Recommended IDE:
 - Visual Studio Code
 - Extensions:
 
-`code --install-extension azemoh.one-monokai`
-
-code --install-extension christian-kohler.npm-intellisense
-
-code --install-extension christian-kohler.path-intellisense
+`code --install-extension christian-kohler.npm-intellisense`
+`code --install-extension christian-kohler.path-intellisense`
 
 code --install-extension daylerees.rainglow
 
