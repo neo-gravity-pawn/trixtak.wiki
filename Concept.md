@@ -15,3 +15,4 @@ Ok, first try (actually the second, but let's pretend)...Using TDD we start with
 
 ## Additional material
  * Card terms: https://en.wikipedia.org/wiki/Glossary_of_card_game_terms
+ * Terminal color rendering: https://misc.flogisoft.com/bash/tip_colors_and_formatting
