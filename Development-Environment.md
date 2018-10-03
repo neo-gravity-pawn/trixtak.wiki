@@ -5,7 +5,7 @@ Requirements:
 Recommended IDE:
 - Visual Studio Code
 - Extensions:
-`code --install-extension azemoh.one-monokai
+`code --install-extension azemoh.one-monokai`
 
 code --install-extension christian-kohler.npm-intellisense
 
