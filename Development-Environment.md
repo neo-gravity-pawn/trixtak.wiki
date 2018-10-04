@@ -2,6 +2,17 @@ Requirements:
 - Node.js (+npm)
 - Git
 
+Setup:
+- clone this repository
+- `npm install`
+
+Tests:
+ - `npm run test`
+ - `npm run test_d` (with debugger attached)
+
+Test Game:
+ - `npm run game`
+
 Recommended IDE:
 - Visual Studio Code
 - Extensions:
