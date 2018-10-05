@@ -3,6 +3,11 @@
 ***
 
 ## TRIXTAK - A trick-tracking card game engine
-Core Features
+### Core Features
 * A backend engine (node.js / Typescript) that allows for flexible realization of trick-tacking games (e.g. "Rage" or "Skull King")
 * Multiplayer Support
+
+### Development Philosophy
+* be as agile as it makes sense (e.g. using KanBan, Sprints)
+* use TDD (at least for core components)
+* don't overthink and KISS
