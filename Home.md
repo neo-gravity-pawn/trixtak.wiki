@@ -8,6 +8,6 @@
 * Multiplayer Support
 
 ### Development Philosophy
-* be as agile as it makes sense (e.g. using Kanban, Sprints)
+* be as agile as it makes sense (e.g. using Kanban, Stories & Sprints)
 * use TDD (at least for core components)
 * don't overthink and KISS
