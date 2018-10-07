@@ -16,6 +16,9 @@ Ok, first try (actually the second, but let's pretend)...Using TDD we start with
 ### Story 01:
 The result of this sprint should be a bare bone "game", where you can only put a card from your hand to the trick with a basic rule applied: the color must fit to the trick color, except for when you don't have the trick color. Thus we need a trick, a hand, cards with colors (not even numbers) and rules, rules checking and an way to transfer a card from the hand to the trick...does this sound to be to much for one sprint? It kind of does...well, we will see... **DONE**
 
+### Story 02:
+The result of this sprint should be a way to determine the current trick winner. This only needs to work for standard cards (e.g. color, number). Thus, we need a rudimentary player object and a way for evaluating the value of a card with respect to a specific game.
+
 ## Additional material
  * Card terms: https://en.wikipedia.org/wiki/Glossary_of_card_game_terms
  * Terminal color rendering: https://misc.flogisoft.com/bash/tip_colors_and_formatting
