@@ -9,7 +9,7 @@ Very generally spoken,a trick card game has:
 * objects can change state (e.g. change of the trump color)
 * actions with respect to rule (e.g. putting a card into the trick)
 
-* [[Concept Details | Concepts]]
+[[Concept Details | Concepts]]
 
 
 ## v01: Top down
