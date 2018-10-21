@@ -17,3 +17,7 @@ Example workflow for transfer to trick:
 2. check if this transfer is valid (rules)
 3. if valid, place card in trick and refer to player
 4. determine current trick winner (rules)
+ * iterate through trick, beginning from the first card
+ * have a variable for currently highest card
+ * 
+
