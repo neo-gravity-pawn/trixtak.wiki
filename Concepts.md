@@ -14,4 +14,6 @@ Structures that a game should have:
 
 Example workflow for transfer to trick:
 1. player selects a card
-1. 
+2. check if this transfer is valid (rules)
+3. if valid, place card in trick and refer to player
+4. determine current trick winner (rules)
